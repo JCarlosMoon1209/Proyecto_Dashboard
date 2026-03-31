@@ -57,4 +57,5 @@ model_selectbox = st.selectbox('Seleciona el modelo', options= model)
 
 st.dataframe(car_data.query('price>=@min_price_slider and price<=@max_price_slider and model==@model_selectbox' ) )
 
+
                      
