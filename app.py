@@ -8,7 +8,7 @@ st.header('Análisis de autos anunciados para venta')
 
 #Crear un botón streamlit
 #hist_button = st.button('Construir Histograma')
-hist_check = st.checkbox("Hacer histograma")
+hist_check = st.checkbox("Hacer histograma de cantidad de millas recorridas de los autos")
 if  hist_check:
     #Escribir un mensaje en la aplicación
     st.write('Creación de un histograma con la distribución de autos seguún las millas recorridas')
@@ -28,7 +28,7 @@ if  hist_check:
     st.plotly_chart(fig, width='stretch')
 
 #scatt_button = st.button('Construir diagrama de Dispersion Millas vs Precio')
-scatt_check = st.checkbox('Hacer una distribución')
+scatt_check = st.checkbox('Hacer una distribución de la distancia recorrida vs el precio del auto')
 if  scatt_check:
 
     st.write('Creación de un diagrama de dispersión')
