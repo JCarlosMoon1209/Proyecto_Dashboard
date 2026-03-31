@@ -40,4 +40,21 @@ if  scatt_check:
 
     st.plotly_chart(fig2, width='stretch')
 
+
+#Hacemos una lista de los modelos existentes en la base de datos y lo guardamos e una variable
+model = car_data['model'].unique()
+
+
+#Agregamos un subtitulo
+st.subheader('Busqueda de autos según precio y modelo' )
+
+#insertamos unos sliders para seleccionar el rango de precios
+min_price_slider = st.slider('Precio Mínimo', min_value=1000, max_value=400000, step=500 )
+max_price_slider = st.slider('Precio Máximo', min_value=400000, max_value=1000, step=500 )
+
+#agregar una selectbox para escoger el modelo con el que se requiere filtrar la informacion
+model_selectbox = st.selectbox('Seleciona el modelo', options= model)
+
+st.dataframe(car_data.query('price>=@min_price_slider and price<=@max_price_slider and model==@model_selectbox' ) )
+
                      

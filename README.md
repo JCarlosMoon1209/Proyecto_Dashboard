@@ -7,3 +7,5 @@ Esta aplicación cuenta con dos opciones a seleccionar:
 
 INSTRUCCIONES
 La se lección de alguna de las opciones o de ambas consiste simplemente en dar click sobre la checkbox deseada!!
+
+URL:   https://proyecto-dashboard-bqf2.onrender.com
